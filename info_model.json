@@ -1,0 +1,9 @@
+{
+  "metode": "K-Means",
+  "k": 2,
+  "silhouette": 0.325749842178847,
+  "davies_bouldin": 1.5324431083429293,
+  "calinski_harabasz": 2963.240660457511,
+  "jumlah_data": 55820,
+  "tanggal": "2026-12-17"
+}

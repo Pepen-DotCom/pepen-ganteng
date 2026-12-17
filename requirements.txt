@@ -1,0 +1,8 @@
+streamlit
+streamlit-option-menu
+pandas
+numpy
+plotly
+pyarrow
+joblib
+scikit-learn==1.6.1
