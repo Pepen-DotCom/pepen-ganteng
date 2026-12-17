@@ -1,8 +1,8 @@
-streamlit
-streamlit-option-menu
-pandas
-numpy
+streamlit==1.68.0
+streamlit-option-menu==0.4.0
+pandas==3.0.5
+numpy==2.5.3
 plotly
 pyarrow
-joblib
-scikit-learn==1.6.1
+joblib==1.6.0
+scikit-learn==1.9.1
